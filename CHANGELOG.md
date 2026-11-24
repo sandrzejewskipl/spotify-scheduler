@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+### Changed:
+- changed 'localhost' to '127.0.0.1' in setup box
+
 ## 2.1.1
 ### Changed:
 - spotipy version bump to 2.26.0
